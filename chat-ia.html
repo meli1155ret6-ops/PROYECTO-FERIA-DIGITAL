@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asistente IA - Portal Agrícola</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <div class="chat-page-header">
+        <h1>🤖 Asistente Agrícola IA</h1>
+        <p>Consejos técnicos para optimizar tu producción agrícola</p>
+    </div>
+
+    <!-- CHAT CONTAINER -->
+    <div class="chat-container">
+        <div id="messages-area"></div>
+        
+        <form class="chat-form" onsubmit="event.preventDefault(); handleSendMessage();">
+            <input 
+                type="text" 
+                id="chat-input" 
+                placeholder="Escribe tu pregunta sobre agricultura..."
+                autocomplete="off"
+            >
+            <button type="button" id="send-btn">Enviar</button>
+        </form>
+    </div>
+
+    <!-- BACK LINK -->
+    <div style="text-align: center; margin-top: 2rem;">
+        <a href="index.html" class="chat-back-link">← Volver al Inicio</a>
+    </div>
+
+    <script src="funciones.js"></script>
+</body>
+</html>

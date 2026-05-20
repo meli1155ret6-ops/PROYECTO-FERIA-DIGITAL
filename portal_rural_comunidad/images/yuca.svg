@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="yucaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D2B48C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B7355;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#yucaBg)"/>
+  <ellipse cx="200" cy="140" rx="50" ry="70" fill="#CD853F" stroke="#8B4513" stroke-width="2"/>
+  <path d="M 185 90 Q 180 60 190 50" stroke="#228B22" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 215 90 Q 220 60 210 50" stroke="#228B22" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="185" cy="60" rx="8" ry="12" fill="#228B22"/>
+  <ellipse cx="215" cy="60" rx="8" ry="12" fill="#228B22"/>
+  <circle cx="200" cy="130" r="5" fill="#A0522D"/>
+  <circle cx="190" cy="150" r="4" fill="#A0522D"/>
+  <circle cx="210" cy="150" r="4" fill="#A0522D"/>
+  <text x="200" y="270" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" fill="#FFFFFF">🥔 Yuca Fresca</text>
+</svg>
